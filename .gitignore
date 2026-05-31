@@ -1,0 +1,33 @@
+# Environments
+venv/
+tf_env/
+env/
+.env
+.venv/
+env.bak/
+venv.bak/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Mac OS folder attributes
+.DS_Store
+
+# Data/Models (Optional depending on size, but usually ignored)
+# If you want to push the models, comment out the following line
+# keras_model.h5
+
+# If the Data folder is massive, ignore it. 
+Data/
+
+# VSCode / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Web Server Caches
+frontend/.cache/
+frontend/dist/
